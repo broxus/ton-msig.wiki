@@ -1,17 +1,16 @@
-### Table of contents
-- Convert address
-- Get public key from private key
-- Generate new address
-- Deploy wallet
-- Get account info
-- Submit new transaction
-- Confirm pending transaction
-- Check whether transaction is confirmed
-- Get multisig parameters
-- Get transaction by id
-- Get pending transactions
-- Get pending transaction ids
-- Get custodians
+- [Convert address](https://github.com/broxus/ton-msig/wiki/Commands#convert-address)
+- [Get public key from private key](https://github.com/broxus/ton-msig/wiki/Commands#generate-new-address)
+- [Generate new address](https://github.com/broxus/ton-msig/wiki/Commands#generate-new-address)
+- [Deploy wallet](https://github.com/broxus/ton-msig/wiki/Commands#deploy-wallet)
+- [Get account info](https://github.com/broxus/ton-msig/wiki/Commands#get-account-info)
+- [Submit new transaction](https://github.com/broxus/ton-msig/wiki/Commands#submit-new-transaction)
+- [Confirm pending transaction](https://github.com/broxus/ton-msig/wiki/Commands#confirm-pending-transaction)
+- [Check whether transaction is confirmed](https://github.com/broxus/ton-msig/wiki/Commands#check-whether-transaction-is-confirmed)
+- [Get multisig parameters](https://github.com/broxus/ton-msig/wiki/Commands#get-multisig-parameters)
+- [Get transaction by id](https://github.com/broxus/ton-msig/wiki/Commands#get-transaction-by-id)
+- [Get pending transactions](https://github.com/broxus/ton-msig/wiki/Commands#get-pending-transactions)
+- [Get pending transaction ids](https://github.com/broxus/ton-msig/wiki/Commands#get-pending-transaction-ids)
+- [Get custodians](https://github.com/broxus/ton-msig/wiki/Commands#get-custodians)
 
 ### Convert address
 ```
