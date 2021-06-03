@@ -69,3 +69,13 @@ ton-msig 0:9DAA3ED732451E7A5F7856D8AE443C94BE554330964B02FEC15AC424303A860F subm
     "transactionId": 0
 }
 ```
+
+### 6. Confirm transaction
+```
+ton-msig 0:9DAA3ED732451E7A5F7856D8AE443C94BE554330964B02FEC15AC424303A860F confirmTransaction 1234567890 \
+    --sign "isolate outdoor parade retreat bulb forum dance jewel zero dentist shove broom"
+```
+###### Output:
+```json
+{}
+```
